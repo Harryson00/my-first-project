@@ -1,0 +1,32 @@
+.card-body {
+  background: green;
+  transition: transform 0.3s;
+  border-radius: 15px;
+}
+
+.card-body:hover {
+  transform: translateY(-5px);
+}
+
+.card {
+  border: none;
+}
+
+.navbar-brand {
+  font-size: 30px;
+  color: white;
+  transition: transform 0.3s;
+}
+
+.navbar-brand:hover {
+  transform: translateY(-5px);
+  color: green;
+}
+
+.nav-link {
+  font-size: larger;
+}
+
+.nav-link:hover {
+  color: green;
+}
